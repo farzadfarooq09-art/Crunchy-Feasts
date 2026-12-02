@@ -1,0 +1,487 @@
+/* ==========================================
+   Crunchy Feast - shared stylesheet (HTML & CSS only)
+   ========================================== */
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff4b2b;
+    padding: 12px 25px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-content {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.nav-content a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-content a:hover {
+    text-decoration: underline;
+}
+
+.nav-content a.active {
+    text-decoration: underline;
+}
+
+.location-dropdown select {
+    padding: 6px;
+    border-radius: 5px;
+    border: none;
+    font-size: 14px;
+}
+
+.nav-content a.login-btn {
+    padding: 6px 12px;
+    background-color: white;
+    color: #ff4b2b;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* CSS-only mobile menu (checkbox trick) */
+.menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ---------- Hero (Home page) ---------- */
+.hero {
+    position: relative;
+    text-align: center;
+    color: white;
+    background-color: #000;
+}
+
+.hero img {
+    width: 100%;
+    display: block;
+    opacity: 0.5;
+}
+
+.hero .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+}
+
+.location-box {
+    background-color: #007bff;
+    padding: 10px 25px;
+    border-radius: 25px;
+    margin-bottom: 15px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.tagline {
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.menu-button {
+    background-color: #ff9500;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+}
+
+/* ---------- Why Choose Section ---------- */
+.why-choose {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: white;
+}
+
+.why-choose h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.why-choose p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.specialties {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.specialty {
+    background-color: #fff;
+    width: 180px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    font-weight: bold;
+    color: #ff4b2b;
+}
+
+/* ---------- Achievements Section ---------- */
+.achievements {
+    background-color: #28a745;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.achievement-box {
+    font-weight: bold;
+    font-size: 18px;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 150px;
+}
+
+/* ---------- Call to Action ---------- */
+.cta {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.cta a {
+    display: inline-block;
+    padding: 20px 40px;
+    background-color: #ff4b2b;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.cta a:hover {
+    background-color: #ff9500;
+}
+
+/* ---------- Page header (inner pages) ---------- */
+.page-header {
+    text-align: center;
+    padding: 40px 20px 10px 20px;
+}
+
+.page-header h1 {
+    font-size: 34px;
+    color: #333;
+}
+
+.page-header p {
+    color: #555;
+    margin-top: 8px;
+}
+
+/* ---------- Menu page ---------- */
+.menu-section {
+    padding: 30px 25px;
+    text-align: center;
+}
+
+.section-title {
+    display: inline-block;
+    background-color: orange;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 50px;
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0 auto 25px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 280px));
+    gap: 25px;
+    justify-content: center;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.menu-card:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-card h3 {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #222;
+}
+
+.price {
+    margin: 8px 0 12px 0;
+    color: #555;
+    font-weight: bold;
+}
+
+.order-btn {
+    display: inline-block;
+    background-color: #ff4b2b;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 18px;
+    border-radius: 6px;
+}
+
+.order-btn:hover {
+    background-color: #ff9500;
+}
+
+/* ---------- Contact page ---------- */
+.contact-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 30px 20px 50px 20px;
+}
+
+.contact-info,
+.contact-form {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    width: 420px;
+    max-width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #ff4b2b;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.contact-info h3 {
+    margin-top: 20px;
+    color: #333;
+}
+
+.contact-info ul {
+    margin: 8px 0 0 20px;
+}
+
+.contact-info li {
+    margin: 5px 0;
+}
+
+.contact-info a {
+    color: #ff4b2b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border: none;
+    background-color: #ff4b2b;
+    color: white;
+    font-size: 17px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #ff9500;
+}
+
+/* ---------- Login / Sign up pages ---------- */
+.auth-page {
+    background-color: #ffe9e5;
+}
+
+.auth-container {
+    width: 350px;
+    max-width: 90%;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.auth-container h2 {
+    margin-bottom: 20px;
+    color: #ff4b2b;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+}
+
+.auth-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    background-color: #ff4b2b;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.auth-btn:hover {
+    background-color: #ff7b4b;
+}
+
+.auth-link {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.auth-link a {
+    color: #ff4b2b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer a {
+    color: #ff9500;
+    text-decoration: none;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .nav-content {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 15px 0;
+        gap: 14px;
+        text-align: center;
+    }
+
+    /* Checked checkbox shows the menu - no JavaScript needed */
+    .menu-toggle:checked ~ .nav-content {
+        display: flex;
+    }
+
+    .tagline {
+        font-size: 18px;
+    }
+
+    .hero img {
+        min-height: 320px;
+        object-fit: cover;
+    }
+}
